@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T15:07:34.890733+00:00",
+  "updated": "2026-11-28T23:24:58.840257+00:00",
   "repos": [
     {
       "repo": "Developer-Magician",
@@ -27,7 +27,7 @@
       "url": "https://github.com/360-Magicians/Job-Magician",
       "description": "Job Magician ",
       "updated_at": "2026-10-08T18:08:29Z",
-      "open_issues": 3,
+      "open_issues": 2,
       "open_prs": 2,
       "latest_commit": {
         "sha": "711d08569bb01039a09113322c2dfa26318b9790",
