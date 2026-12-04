@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T06:22:03.012031+00:00",
+  "updated": "2026-12-04T07:33:33.754989+00:00",
   "repos": [
     {
       "repo": "Developer-Magician",
@@ -166,13 +166,13 @@
       "full_name": "pinkycollie/ai-magicians-gcp",
       "url": "https://github.com/pinkycollie/ai-magicians-gcp",
       "description": "360 Magicians Vertical AI Platform - a federated AI worker system designed to make digital experiences accessible to 70+ million deaf people worldwide.",
-      "updated_at": "2026-08-06T04:26:41Z",
-      "open_issues": 2,
-      "open_prs": 2,
+      "updated_at": "2026-12-04T01:41:14Z",
+      "open_issues": 1,
+      "open_prs": 1,
       "latest_commit": {
-        "sha": "ccaada629ee547858094c9a03f3a6602b8257a0a",
-        "date": "2026-11-23T12:57:39Z",
-        "message": "Add CodeQL analysis workflow configuration"
+        "sha": "457e7053e3991fc5e0bf5fee2e96f131f9841332",
+        "date": "2026-12-04T01:44:11Z",
+        "message": "Bump the npm_and_yarn group across 1 directory with 3 updates\n\nBumps the npm_and_yarn group with 2 updates in the / directory: [next](https://github.com/vercel/next.js) and [postcss](https://github.com/postcss/postcss).\n\n\nUpdates `next` from 15.5.19 to 15.5.22\n- [Release notes](https://github.com/vercel/next.js/releases)\n- [Commits](https://github.com/vercel/next.js/compare/v15.5.19...v15.5.22)\n\nUpdates `postcss` from 8.5.11 to 8.5.23\n- [Release notes](https://github.com/postcss/postcss/releases)\n- [Changelog](https://github.com/postcss/postcss/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/postcss/postcss/compare/8.5.11...8.5.23)\n\nUpdates `sharp` from 0.34.5 to 0.35.3\n- [Release notes](https://github.com/lovell/sharp/releases)\n- [Commits](https://github.com/lovell/sharp/compare/v0.34.5...v0.35.3)\n\n---\nupdated-dependencies:\n- dependency-name: next\n  dependency-version: 15.5.22\n  dependency-type: direct:production\n  dependency-group: npm_and_yarn\n- dependency-name: postcss\n  dependency-version: 8.5.23\n  dependency-type: direct:development\n  dependency-group: npm_and_yarn\n- dependency-name: sharp\n  dependency-version: 0.35.3\n  dependency-type: indirect\n  dependency-group: npm_and_yarn\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>"
       },
       "latest_release": null,
       "private": false,
