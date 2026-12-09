@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T17:44:34.124869+00:00",
+  "updated": "2026-12-09T03:18:28.855681+00:00",
   "repos": [
     {
       "repo": "Developer-Magician",
@@ -47,8 +47,8 @@
       "url": "https://github.com/DeafAUTH/Nextjs-DeafAUTH",
       "description": "DeafAUTH is a focused identity and accessibility orchestration layer for Next.js apps, built to help teams reliably discover, prompt for, persist, and track accessibility needs for Deaf and hard-of-hearing learners.",
       "updated_at": "2026-10-02T04:40:46Z",
-      "open_issues": 19,
-      "open_prs": 19,
+      "open_issues": 20,
+      "open_prs": 20,
       "latest_commit": {
         "sha": "640699905d6949eb79fbfff4e92c962c17c49ea7",
         "date": "2026-11-26T20:02:32Z",
