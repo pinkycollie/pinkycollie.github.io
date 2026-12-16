@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T00:41:20.610160+00:00",
+  "updated": "2026-12-16T01:57:40.837140+00:00",
   "repos": [
     {
       "repo": "Developer-Magician",
@@ -535,12 +535,12 @@
       "url": "https://github.com/VR4DEAF/businessmagician",
       "description": "A comprehensive business formation platform for deaf entrepreneurs, providing tools for business development, document management, and self-employment services.",
       "updated_at": "2026-06-05T05:53:51Z",
-      "open_issues": 13,
-      "open_prs": 13,
+      "open_issues": 12,
+      "open_prs": 12,
       "latest_commit": {
-        "sha": "b20ddc48d27f30fac701e3277685c583b2626ecc",
-        "date": "2026-11-13T06:56:31Z",
-        "message": "Bump @grpc/grpc-js in the npm_and_yarn group across 1 directory\n\nBumps the npm_and_yarn group with 1 update in the / directory: [@grpc/grpc-js](https://github.com/grpc/grpc-node).\n\n\nUpdates `@grpc/grpc-js` from 1.13.3 to 1.14.4\n- [Release notes](https://github.com/grpc/grpc-node/releases)\n- [Commits](https://github.com/grpc/grpc-node/compare/@grpc/grpc-js@1.13.3...@grpc/grpc-js@1.14.4)\n\n---\nupdated-dependencies:\n- dependency-name: \"@grpc/grpc-js\"\n  dependency-version: 1.14.4\n  dependency-type: indirect\n  dependency-group: npm_and_yarn\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>"
+        "sha": "b90c859e8a48f599a6b89ab1bcfec52fbe24086e",
+        "date": "2026-12-15T22:38:32Z",
+        "message": "Bump node from 25-slim to 26-slim\n\nBumps node from 25-slim to 26-slim.\n\n---\nupdated-dependencies:\n- dependency-name: node\n  dependency-version: 26-slim\n  dependency-type: direct:production\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>"
       },
       "latest_release": null,
       "private": false,
@@ -595,8 +595,8 @@
       "url": "https://github.com/MBTQ-dev/Auto-API",
       "description": "Visual-first API integration with auto-deployment to mbtq.dev",
       "updated_at": "2026-10-17T19:48:22Z",
-      "open_issues": 1,
-      "open_prs": 1,
+      "open_issues": 0,
+      "open_prs": 0,
       "latest_commit": {
         "sha": "90d755ca15f2c0973b738bbff24aa8451b2fa9ad",
         "date": "2026-11-18T10:45:34Z",
