@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T23:18:33.866084+00:00",
+  "updated": "2026-12-31T05:12:18.382171+00:00",
   "repos": [
     {
       "repo": "Developer-Magician",
@@ -227,12 +227,12 @@
       "url": "https://github.com/pinkycollie/deaf-first-platform",
       "description": "monorepo containing multiple services designed with accessibility as the primary focus. It includes authentication, real-time synchronization, AI workflows, and specialized accessibility nodes.",
       "updated_at": "2026-10-18T05:17:20Z",
-      "open_issues": 32,
-      "open_prs": 32,
+      "open_issues": 31,
+      "open_prs": 31,
       "latest_commit": {
-        "sha": "0d767f288804c063482860138e2bf54784dfe33d",
-        "date": "2026-10-18T05:15:46Z",
-        "message": "Apply batched suggestions from code review\n\nCo-authored-by: Copilot Autofix powered by AI <62310815+github-advanced-security[bot]@users.noreply.github.com>\nSigned-off-by: Pinky Collie <199848471+pinkycollie@users.noreply.github.com>"
+        "sha": "333c566b6949631a8078be77c9e1d73fa625f47f",
+        "date": "2026-12-31T00:07:27Z",
+        "message": "docs: simplify README and document OPA governance (#162)\n\n## Summary\n\n- Replace duplicated and outdated README content with a concise project\noverview.\n- Document the component layout, local development workflow, validation\ncommands, and repository guides.\n- Add OPA/Rego governance architecture, policy domains, implementation\norder, and an example PinkSync decision contract.\n\n## Validation\n\n- Verified local Markdown links.\n- Checked README formatting with Prettier.\n\nCo-authored-by: copilot-swe-agent[bot] <198982749+Copilot@users.noreply.github.com>"
       },
       "latest_release": null,
       "private": false,
